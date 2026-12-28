@@ -17,7 +17,7 @@ Welcome to my Python Learning Journey! This repository documents my progress in 
 ## 🛠️ Projects
 
 - Car Information System
-- Expense Tracker
+- cotton harvesting management system
 - More projects coming soon...
 
 ## 💻 Tools Used
