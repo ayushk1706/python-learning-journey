@@ -1,5 +1,5 @@
 # python-learning-journey
-# Python Learning Journey 🐍
+# Python Learning Journey 
 
 Welcome to my Python Learning Journey! This repository documents my progress in learning Python through coding practice, exercises, and mini-projects.
 
@@ -23,10 +23,10 @@ Welcome to my Python Learning Journey! This repository documents my progress in 
 - Visual Studio Code
 - Git & GitHub
 
-Goal
-To strengthen my programming fundamentals, improve problem-solving skills, and use Python knowledge in my software and full-stack development journey.
+ Goal
+  -To strengthen my programming fundamentals, improve problem-solving skills, and use Python knowledge in my software and full-stack development journey.
 
-About Me
-Computer Engineering Student | Python Learner | Aspiring Full-Stack Developer
+ About Me
+  -Computer Engineering Student | Python Learner | Aspiring Full-Stack Developer
 
-**Learning, Practising and Improving Every Day!**
+ Learning, Practising and Improving Every Day!
